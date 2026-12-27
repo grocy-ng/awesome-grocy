@@ -91,6 +91,7 @@ Small, early and personal projects that complement the [main list](readme.md). C
 - [Grocy Barcode Wizard](https://github.com/Leeft/grocy-barcode-wizard) - Mobile-first web front end for scanning barcodes and running inventory tasks in Grocy.
 - [Grocy Discord Integration](https://github.com/Liam212/grocy-discord-intergration) - Discord bot that scans barcodes posted in a channel to consume, purchase or add Grocy products.
 - [Grocy Product Helper](https://github.com/Raph563/Grocy_Product_Helper) - Grocy add-on for barcode lookup via Open Food Facts, auto-creating products from scans and importing photos.
+- [grocy-barcode-scanner (burnsidet)](https://bitbucket.org/burnsidet/grocy-barcode-scanner) - Home Assistant add-on for scanning barcodes into Grocy.
 - [grocy-barcode-scanner](https://github.com/swnf/grocy-barcode-scanner) - Barcode scanner for Grocy with buzzer feedback, run as a Docker container with a barcode server.
 - [grocy-ultimate-lookup](https://github.com/Walter0697/grocy-ultimate-lookup) - FastAPI barcode lookup service across several sources, with a thin PHP plugin that connects it to Grocy.
 - [grocy_scanner_util](https://github.com/erinalbers/grocy_scanner_util) - Python utility that connects a USB HID barcode scanner to the Grocy API for headless scanning.

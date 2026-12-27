@@ -72,6 +72,7 @@ Archived, deprecated and stale projects, kept for reference and as starting poin
 - [ESP32 Grocy barcode scanner](https://github.com/XDROLLOXD/ESP32_Grocy_Barcode_Scanner) - ESP32 scanner with a GM60 module for Grocy, with an MQTT interface in version 2.0.
 - [ESP32-2432S022 LVGL example](https://github.com/Risto97/ESP32-2432S022_lvgl_example) - Runs a smart fridge app on an ESP32 display that reads and updates Grocy stock through the Grocy HTTP API.
 - [Grocy Pad](https://github.com/tjhowse/grocy_pad) - MicroPython shopping list device for ESP32 boards that works with Grocy.
+- [grocy-pantryscanner-GTK](https://github.com/dominiczedler/grocy-pantryscanner-GTK) - GTK pantry scanner for Grocy on a Raspberry Pi.
 - [grocy_client](https://github.com/jtommi/grocy_client) - Headless Raspberry Pi client that opens a Grocy product if it is closed, or consumes it if it is open.
 - [kitchenConsumer](https://github.com/georgegebbett/kitchenConsumer) - Python kitchen-screen app with some Grocy and Barcode Buddy functions, not yet ready for use.
 
@@ -79,6 +80,7 @@ Archived, deprecated and stale projects, kept for reference and as starting poin
 
 - [brother_ql_web (Grocy)](https://github.com/koppenho/brother_ql_web) - Web service for printing labels on Brother QL printers, with Grocy label support.
 - [johnnieblows/brother_ql_web](https://hub.docker.com/r/johnnieblows/brother_ql_web) - Docker image of a brother_ql_web fork with Grocy API support.
+- [Thermopolist](https://gitlab.com/derobert/grocy-label-printer) - Prints Grocy labels on a Brother PT-P910BT printer over Bluetooth.
 
 ## Home Assistant Integrations
 
@@ -179,6 +181,7 @@ Archived, deprecated and stale projects, kept for reference and as starting poin
 
 - [ansible-grocy-bare-metal](https://github.com/dfedde/ansible-grocy-bare-metal) - Ansible playbook that installs Grocy on a Debian server.
 - [ansible-grocy](https://gitlab.com/corymollet/ansible-grocy) - Ansible playbooks that deploy Grocy with docker-compose on Fedora.
+- [aws-grocy](https://gitlab.com/codingJWilliams/aws-grocy) - Terraform setup for running Grocy on AWS.
 - [cloud-grocy](https://github.com/abhinavrau/cloud-grocy) - Script that deploys Grocy on AWS with TLS, DNS registration and daily database backups.
 - [docker-apache2-grocy](https://github.com/mback2k/docker-apache2-grocy) - Personal Docker image that runs Grocy on an Apache2 web server.
 - [docker-barcodebuddy](https://github.com/WoosterInitiative/docker-barcodebuddy) - Docker setup for Barcode Buddy, the barcode add-on for Grocy.
@@ -187,6 +190,7 @@ Archived, deprecated and stale projects, kept for reference and as starting poin
 - [Grocy dev server](https://github.com/Mik-/grocy-dev-server) - Scripts that set up a Grocy development server with TLS on port 8443 for testing on mobile devices.
 - [Grocy Docker Compose](https://github.com/robertocmfgt/grocy) - Docker Compose file that deploys Grocy as a Portainer stack or on any Docker host.
 - [grocy-compose](https://github.com/rickyjericevich/grocy-compose) - Docker Compose file for deploying Grocy.
+- [grocy-container](https://github.com/girlpunk/grocy-container) - Dockerfile that builds a Grocy container image.
 - [Grocy-Debian](https://github.com/Will711990/Grocy-Debian) - Install script that sets up Grocy on a fresh Debian system.
 - [grocy-docker (grocy)](https://github.com/grocy/grocy-docker) - Community Docker setup, archived and marked as outdated.
 - [grocy-docker (lukaskorte)](https://gitlab.com/lukaskorte/grocy-docker) - Fork of the community Docker setup with a Helm chart.
