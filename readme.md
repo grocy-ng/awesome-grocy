@@ -179,7 +179,6 @@
 - [YunoHost](https://github.com/YunoHost-Apps/grocy_ynh) - Package that installs and upgrades Grocy on YunoHost.
 - [NixOS](https://github.com/NixOS/nixpkgs/blob/master/nixos/modules/services/web-apps/grocy.nix) - Service module in nixpkgs.
 - [Arch Linux](https://aur.archlinux.org/packages/grocy) - Server package in the AUR.
-- [Unraid](https://ca.unraid.net/apps/grocy-1i019vi0vukzea) - Template in Unraid Community Applications.
 
 ## Guides and Videos
 
