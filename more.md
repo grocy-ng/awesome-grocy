@@ -180,6 +180,7 @@ Small, early and personal projects that complement the [main list](readme.md). C
 - [Jeedom Plugin](https://hotfirenet.github.io/jeedom_docs/plugins/grocy/fr_FR/) - Plugin for the Jeedom home automation system, documented in French.
 - [Kitchen cooking engine](https://github.com/R00S/meater-in-local-haos) - Home Assistant cooking system that can sync shopping and stock items with Grocy.
 - [Life Assistant](https://github.com/nickzou/life-assistant) - Creates Grocy meal plan entries from ClickUp task webhooks through a Grocy service module.
+- [Tracked tasks blueprint](https://github.com/jfmcarreira/home-assistant-config/blob/HEAD/blueprints/automation/tasks/tracked_tasks.yaml) - Portuguese blueprint that consumes a Grocy product when a recurring task is done.
 - [WLED Grocy Indicator](https://github.com/samaro119/WLED_Grocy_Indicator) - Python scripts that set WLED room lights to show the state of Grocy chores for each room.
 
 ## Voice and Chat Bots
@@ -307,7 +308,9 @@ Small, early and personal projects that complement the [main list](readme.md). C
 ## Deployment
 
 - [aac-grocy](https://github.com/app-as-code/aac-grocy) - Deployment definition that runs the linuxserver.io Grocy image at a pinned version.
+- [Cosmos](https://github.com/azukaar/cosmos-servapps-official/tree/HEAD/servapps/Grocy) - App in the Cosmos Cloud market.
 - [docker-grocy (linuxserver playground)](https://github.com/linuxserver-playground/docker-grocy) - Grocy container image from the LinuxServer v2 build pipeline, in a playground repository.
+- [ElfHosted container](https://github.com/elfhosted/containers/tree/HEAD/apps/grocy) - Grocy container image built by ElfHosted.
 - [Grocy Ansible role](https://github.com/MurphyWants/murphywants-ansible-role-application-grocy) - Ansible role for deploying Grocy from a container image; the README is still the role template.
 - [Grocy CF](https://github.com/2gn/grocy-cf) - Grocy-API-compatible server with a web UI that runs on Cloudflare Workers and D1.
 - [Grocy for Docker](https://github.com/silverrick88/grocy) - Unofficial Debian-based Grocy image with daily upstream version checks and Unraid support.

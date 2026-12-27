@@ -125,6 +125,7 @@ Archived, deprecated and stale projects, kept for reference and as starting poin
 
 ## Recipes and Meal Planning
 
+- [dialated-tree](https://github.com/akiraheid/dialated-tree) - Command line tool that adds recipes and their ingredients to Grocy from files.
 - [GrocyToChatGPT](https://github.com/yppdr/GrocyToChatGPT) - Application that generates recipes with ChatGPT from the food in a Grocy stock.
 - [recipe2grocy](https://github.com/Lucki/recipe2grocy) - Proof-of-concept tool that imports scraped recipes from a URL or HTML file into Grocy.
 
@@ -134,6 +135,7 @@ Archived, deprecated and stale projects, kept for reference and as starting poin
 - [Grocy Picnic](https://github.com/koenieee/Grocy-Picnic) - Python connector that adds Picnic online supermarket orders to Grocy.
 - [Grocy Trolley](https://github.com/finn-wa/grocy-trolley) - Text-based tool that imports online shop products into Grocy and sends Grocy shopping lists to online orders.
 - [grocy-klimadb-importer](https://github.com/zunin/grocy-klimadb-importer) - Importer for a KlimaDB xlsx spreadsheet, loading its data into Grocy.
+- [grocy-picnic-sync](https://github.com/crooy/grocy-picnic-sync) - Early Python tool for syncing products from Picnic into Grocy.
 - [grocy-unit-import-script](https://gitlab.com/Erik.Lundstedt/grocy-unit-import-script) - PHP script that imports quantity units into Grocy.
 - [GrocyPY](https://github.com/rourke750/GrocyPY) - Python tool for importing online receipts into Grocy, dating from 2019.
 - [LidGroSyncer](https://github.com/vorostamas/LidGroSyncer) - Python script that adds starred Lidl receipt items to Grocy, creating missing products.
@@ -200,10 +202,14 @@ Archived, deprecated and stale projects, kept for reference and as starting poin
 - [hw2k_grocy_ynh](https://github.com/7357-2022/hw2k_grocy_ynh) - YunoHost package fork of Grocy made for the HW2K website.
 - [iocage-plugin-grocy (dacto)](https://github.com/dacto/iocage-plugin-grocy) - Plugin that installs Grocy on FreeBSD through iocage, with settings managed as iocage properties.
 - [iocage-plugin-grocy](https://github.com/cykacookie/iocage-plugin-grocy) - Plugin that runs Grocy in a FreeBSD jail through iocage.
+- [k8s-grocy (~johnhamelink)](https://git.sr.ht/~johnhamelink/k8s-grocy) - Kubernetes manifests that run Grocy.
 - [k8s-grocy](https://git.sr.ht/~johnhamelink/k8s-grocy/) - Kubernetes configuration.
+- [k8s-home-lab chart](https://github.com/k8s-home-lab/helm-charts/tree/HEAD/unmaintained/grocy) - Helm chart for Grocy, kept in the unmaintained folder.
 - [LinuxServer Grocy container](https://github.com/linuxserver/docker-grocy) - LinuxServer.io image, deprecated in December 2026.
 - [rockpro64 install log](https://github.com/refactoriel/rockpro64) - Installation log for Grocy, NextCloudPi and Armbian on a RockPro64.
+- [Selfhosted Templates](https://github.com/SelfhostedPro/selfhosted_templates) - Portainer template collection that includes Grocy.
 - [service_grocy](https://github.com/xXluki98Xx/service_grocy) - Archived Ansible playbook that deploys Grocy on a Hodgins server.
+- [uberspace-helper](https://github.com/EV21/uberspace-helper) - Scripts that install and update Grocy on Uberspace hosting.
 
 ## Other
 

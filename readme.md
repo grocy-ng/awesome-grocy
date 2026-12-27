@@ -180,6 +180,13 @@
 - [YunoHost](https://github.com/YunoHost-Apps/grocy_ynh) - Package that installs and upgrades Grocy on YunoHost.
 - [NixOS](https://github.com/NixOS/nixpkgs/blob/master/nixos/modules/services/web-apps/grocy.nix) - Service module in nixpkgs.
 - [Arch Linux](https://aur.archlinux.org/packages/grocy) - Server package in the AUR.
+- [Coolify](https://github.com/coollabsio/coolify/blob/HEAD/templates/compose/grocy.yaml) - One-click service template for Coolify.
+- [CapRover](https://github.com/caprover/one-click-apps/blob/HEAD/public/v5/apps/grocy.yml) - One-click app for CapRover.
+- [Easypanel](https://github.com/easypanel-io/templates/tree/HEAD/templates/grocy) - Template that deploys Grocy on Easypanel.
+- [Dokploy](https://github.com/Dokploy/templates/tree/HEAD/blueprints/grocy) - Template that deploys Grocy on Dokploy.
+- [Arcane](https://github.com/getarcaneapp/templates/tree/HEAD/templates/grocy) - Compose template for the Arcane Docker manager.
+- [DockSTARTer](https://github.com/GhostWriters/DockSTARTer-Templates/tree/HEAD/.apps/grocy) - Grocy app definition for DockSTARTer.
+- [TrueCharts](https://github.com/trueforge-org/truecharts/tree/HEAD/charts/stable/grocy) - Helm chart for Grocy maintained by TrueForge.
 
 ## Guides and Videos
 
