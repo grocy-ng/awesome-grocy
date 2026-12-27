@@ -206,6 +206,7 @@ Small, early and personal projects that complement the [main list](readme.md). C
 - [aoop-mcp](https://github.com/Spectralpt/aoop-mcp) - MCP server that exposes Grocy shopping list, task and user endpoints as tools for AI agents.
 - [Barcode Scout](https://github.com/vkoukis/barcode-scout) - AI agent for Grocy that aims to handle barcode scanning, still a work in progress.
 - [Brewing MCP](https://github.com/johndoyle/brewing-mcp) - MCP platform for brewing tools that includes a Grocy MCP server.
+- [Extended OpenAI Conversation example](https://github.com/jekalmin/extended_openai_conversation/blob/HEAD/examples/component_function/grocy/README.md) - Example functions that let a Home Assistant conversation agent read and complete Grocy chores.
 - [FoodTracker](https://github.com/kimjammer/FoodTracker) - Discord-driven kitchen assistant that uses Gemini and the grocy-mcp server to manage stock, meals and chores.
 - [Grocy AI task management](https://github.com/zapawc/grocy-ai-task-management) - Documentation-first reference for using a conversational AI to find and update Grocy tasks.
 - [Grocy Assistant (snksqldba88)](https://github.com/snksqldba88/grocy-assistant) - Flask chat interface that uses natural language to work with Grocy inventory, runs in Docker.
@@ -319,6 +320,7 @@ Small, early and personal projects that complement the [main list](readme.md). C
 - [1Panel third-party app store](https://github.com/okxlin/appstore/tree/HEAD/apps/grocy-linuxserver) - Grocy app for the 1Panel server panel.
 - [aac-grocy](https://github.com/app-as-code/aac-grocy) - Deployment definition that runs the linuxserver.io Grocy image at a pinned version.
 - [Alpine Linux package](https://gitlab.alpinelinux.org/alpine/aports/-/tree/master/community/grocy) - Grocy package in the Alpine community repository.
+- [Autark-OS](https://github.com/autark-labs/autark-os/blob/HEAD/backend/src/main/resources/catalog/apps/grocy/manifest.yaml) - One-click app catalog with a Grocy manifest.
 - [Cosmos](https://github.com/azukaar/cosmos-servapps-official/tree/HEAD/servapps/Grocy) - App in the Cosmos Cloud market.
 - [docker-grocy (linuxserver playground)](https://github.com/linuxserver-playground/docker-grocy) - Grocy container image from the LinuxServer v2 build pipeline, in a playground repository.
 - [ElfHosted container](https://github.com/elfhosted/containers/tree/HEAD/apps/grocy) - Grocy container image built by ElfHosted.
@@ -342,7 +344,12 @@ Small, early and personal projects that complement the [main list](readme.md). C
 - [LinuxServer reverse proxy sample](https://github.com/linuxserver/reverse-proxy-confs/blob/HEAD/grocy.subdomain.conf.sample) - Nginx subdomain configuration for Grocy behind SWAG.
 - [LinuxServer.io Build on GitLab](https://gitlab.com/Linuxserver.io/docker-grocy) - Mirror of the deprecated image build.
 - [Lissy93 Portainer templates](https://github.com/Lissy93/portainer-templates) - Portainer template collection that includes Grocy.
+- [Njord Deploy components](https://github.com/HenkVanHoek/njord-deploy-components/blob/HEAD/component_templates/grocy/docker-compose.template.yml) - Docker and Podman stack template for Grocy.
+- [Pi-Hosted](https://github.com/novaspirit/pi-hosted/blob/HEAD/template/apps/grocy.json) - Portainer template for running Grocy on a Raspberry Pi.
+- [podbox quadlet](https://github.com/redbeardymcgee/podbox/blob/HEAD/quadlets/grocy/grocy.container) - Rootless Podman Quadlet file for Grocy.
+- [ProxMenux](https://github.com/MacRimi/ProxMenux/blob/HEAD/oci/catalog/overlays/grocy.json) - Proxmox VE toolkit with a Grocy entry in its container catalog.
 - [QuenchWorks Grocy chart](https://artifacthub.io/packages/helm/quench-grocy/grocy) - Helm chart that runs Grocy as a nonroot container with SQLite on a volume.
+- [Rootless Podman Quadlet](https://github.com/upmcplanetracker/rootless-podman-quadlets/blob/HEAD/grocy/grocy.container) - Quadlet file that runs Grocy under rootless Podman.
 - [sarab97 Grocy chart](https://github.com/sarab97/helm-charts) - Helm chart repository with a chart for Grocy 3.3.
 - [Syncloud](https://github.com/syncloud/grocy) - Grocy app package for Syncloud.
 - [TerraMaster TOS package](https://github.com/waskevin/tnas-app-grocy-extra) - Offline materials for running Grocy on TerraMaster NAS devices.
@@ -360,6 +367,7 @@ Small, early and personal projects that complement the [main list](readme.md). C
 - [Grocy website](https://github.com/grocy/grocy-website) - Source code of the Grocy marketing website at grocy.info.
 - [Hob plugins](https://github.com/hob-bot/hob-plugins) - Packages a Grocy plugin for the Hob app, listed under the home and shopping categories.
 - [kanomnom-python-server](https://github.com/tarmily-kanomnom-000/kanomnom-python-server) - FastAPI server with services, caches and manifest tooling that manage a Grocy instance.
+- [LLDAP configuration for Grocy](https://github.com/lldap/lldap/blob/HEAD/example_configs/grocy.md) - Guide to signing in to Grocy with the LLDAP directory server.
 - [omarchy-grocy](https://github.com/shadetheory/omarchy-grocy) - Omarchy bar widget showing Grocy stock and next Monday's shopping list, with optional Kroger prices.
 - [OpenClaw Kitchen](https://github.com/brokemac79/openclaw-kitchen) - Self-hosted weekly meal planner with cookbook and shopping list that can connect to Grocy.
 - [Tare](https://github.com/trig-point/tare) - Nutrition and body composition tracker that reads pantry stock from a Grocy instance when its Grocy URL and API key are set.
