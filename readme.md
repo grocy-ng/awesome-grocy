@@ -210,6 +210,6 @@
 
 ## Footnotes
 
-The [more projects](more.md) file lists small, early and personal projects. The [inactive projects](inactive.md) file lists archived, deprecated and stale projects, meaning no commits since January 2025.
+The [more projects](more.md) file lists small, early and personal projects. The [inactive projects](inactive.md) file lists archived, deprecated and stale projects, meaning no commits since January 2025. The [forks](forks.md) file lists forks of these projects that have changes of their own.
 
 The logo comes from Grocy, which Bernd Bestel publishes under the MIT license.

@@ -7,6 +7,7 @@ Thanks for helping to improve this list.
 - [readme.md](readme.md) holds maintained projects that you have used or checked and can recommend.
 - [more.md](more.md) holds small, early and personal projects.
 - [inactive.md](inactive.md) holds archived, deprecated projects and those with no commits for about two years.
+- [forks.md](forks.md) holds forks that have code or configuration changes of their own.
 
 ## Adding a Project
 
