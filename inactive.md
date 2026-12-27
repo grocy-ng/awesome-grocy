@@ -210,6 +210,7 @@ Archived, deprecated and stale projects, kept for reference and as starting poin
 - [Selfhosted Templates](https://github.com/SelfhostedPro/selfhosted_templates) - Portainer template collection that includes Grocy.
 - [service_grocy](https://github.com/xXluki98Xx/service_grocy) - Archived Ansible playbook that deploys Grocy on a Hodgins server.
 - [uberspace-helper](https://github.com/EV21/uberspace-helper) - Scripts that install and update Grocy on Uberspace hosting.
+- [xneo1 Portainer stack](https://github.com/xneo1/portainer_templates/blob/HEAD/Template/Stack/grocy.yml) - Portainer stack file for Grocy.
 
 ## Other
 
