@@ -51,6 +51,7 @@
 - [Provender](https://github.com/bolorundurovj/Provender) - Android and web client that shows what needs attention and books it in a few taps.
 - [Grocy Shopping List](https://github.com/ruets/grocy-shoppinglist) - Shopping list app that keeps the cart in Grocy so several phones share it.
 - [Pebble Grocy](https://github.com/pommesbude3/pebble-grocy) - Pebble watch app that shows the shopping list and syncs checked items.
+- [Reserves](https://apps.apple.com/us/app/reserves-pantry-expiry/id6845044361) - Native iOS app for Grocy with barcode scanning, stock tracking and offline shopping lists, also usable without a server.
 
 ## Web Frontends
 
