@@ -13,6 +13,7 @@ Archived, deprecated and stale projects, kept for reference and as starting poin
 - [Label Printing](#label-printing)
 - [Home Assistant Integrations](#home-assistant-integrations)
 - [Home Assistant Cards](#home-assistant-cards)
+- [Home Assistant Add-ons](#home-assistant-add-ons)
 - [Automation](#automation)
 - [Voice and Chat Bots](#voice-and-chat-bots)
 - [AI and MCP](#ai-and-mcp)
@@ -26,8 +27,8 @@ Archived, deprecated and stale projects, kept for reference and as starting poin
 ## Forks and Alternative Servers
 
 - [grocybag](https://github.com/ifpthenq/grocybag) - Fork of Grocy that claims added features, which its README does not list.
-- [not-grocy](https://github.com/hackathi/not-grocy) - Archived fork of Grocy from 2021, with public demos never set up.
 - [not-grocy-server](https://github.com/mohe2015/not-grocy-server) - Experimental Rust backend for the not-grocy fork.
+- [not-grocy](https://github.com/hackathi/not-grocy) - Archived fork of Grocy from 2021, with public demos never set up.
 
 ## Android
 
@@ -53,9 +54,11 @@ Archived, deprecated and stale projects, kept for reference and as starting poin
 
 ## Barcode Scanning
 
+- [Barcode Buddy documentation](https://github.com/Forceu/barcodebuddy-documentation) - Documents Barcode Buddy, which sends scanned barcodes to a Grocy server through its API.
 - [barcode-reader](https://github.com/mrVanDalo/barcode-reader) - Nix flake that reads USB barcode scanner input from /dev/input and prints each scan.
-- [grocy-barcode](https://github.com/nadiamoe/grocy-barcode) - Daemon that adds or removes Grocy products when a barcode reader scans them.
+- [Boomcode barcode plugin](https://gitlab.com/alirezashr/grocy-boomcode-barcode-plugin) - Grocy barcode lookup plugin for GS1 Iran codes.
 - [grocy-barcode-plugin](https://github.com/amazingproducer/grocy-barcode-plugin) - Grocy plugin that looks up product names for barcodes on upc.shamacon.us.
+- [grocy-barcode](https://github.com/nadiamoe/grocy-barcode) - Daemon that adds or removes Grocy products when a barcode reader scans them.
 - [grocy-create-product](https://github.com/andreheuer/grocy-create-product) - Python script that creates Grocy products from scanned barcodes using Open Food Facts data.
 - [grocy-headless-client](https://github.com/amazingproducer/grocy-headless-client) - Headless USB barcode scanner client that adds scanned products to Grocy stock.
 - [grocy-pyscanner](https://github.com/grocy/grocy-pyscanner) - Python barcode scanning helper, outdated and unmaintained.
@@ -67,6 +70,7 @@ Archived, deprecated and stale projects, kept for reference and as starting poin
 ## Hardware
 
 - [ESP32 Grocy barcode scanner](https://github.com/XDROLLOXD/ESP32_Grocy_Barcode_Scanner) - ESP32 scanner with a GM60 module for Grocy, with an MQTT interface in version 2.0.
+- [ESP32-2432S022 LVGL example](https://github.com/Risto97/ESP32-2432S022_lvgl_example) - Runs a smart fridge app on an ESP32 display that reads and updates Grocy stock through the Grocy HTTP API.
 - [Grocy Pad](https://github.com/tjhowse/grocy_pad) - MicroPython shopping list device for ESP32 boards that works with Grocy.
 - [grocy_client](https://github.com/jtommi/grocy_client) - Headless Raspberry Pi client that opens a Grocy product if it is closed, or consumes it if it is open.
 - [kitchenConsumer](https://github.com/georgegebbett/kitchenConsumer) - Python kitchen-screen app with some Grocy and Barcode Buddy functions, not yet ready for use.
@@ -74,6 +78,7 @@ Archived, deprecated and stale projects, kept for reference and as starting poin
 ## Label Printing
 
 - [brother_ql_web (Grocy)](https://github.com/koppenho/brother_ql_web) - Web service for printing labels on Brother QL printers, with Grocy label support.
+- [johnnieblows/brother_ql_web](https://hub.docker.com/r/johnnieblows/brother_ql_web) - Docker image of a brother_ql_web fork with Grocy API support.
 
 ## Home Assistant Integrations
 
@@ -87,12 +92,18 @@ Archived, deprecated and stale projects, kept for reference and as starting poin
 - [Grocy chores card](https://github.com/isabellaalstrom/lovelace-grocy-chores-card) - Archived Lovelace card that shows Grocy chores and tasks.
 - [Grocy Meals Card](https://github.com/torrancew/lovelace-grocy-meals-card) - Lovelace card that shows the Grocy meal plan on a Home Assistant dashboard.
 - [Grocy tasks card (deprecated)](https://github.com/isabellaalstrom/lovelace-grocy-tasks-card) - Deprecated Lovelace card for Grocy tasks, replaced by the chores card.
+- [grocy-chores-card (clarinetJWD)](https://github.com/clarinetJWD/lovelace-grocy-chores-card) - Fork of the Lovelace card for Grocy chores and tasks.
 - [grocy-chores-card](https://github.com/cmmtchll/lovelace-grocy-card-flexible) - Lovelace card that shows and interacts with Grocy chores and tasks in Home Assistant.
+
+## Home Assistant Add-ons
+
+- [Grocy API wrapper add-on](https://github.com/Timmwardion/hassio_addons_mmg) - Runs a Home Assistant add-on that wraps the Grocy API.
 
 ## Automation
 
 - [grocy-chores-notifier](https://github.com/gx1400/grocy-chores-notifier) - Python app that sends Pushover notifications listing Grocy chores due in the next seven days.
 - [grocy-notifier](https://github.com/stephen304/grocy-notifier) - Script that sends Grocy chore reminders to a WhatsApp group on a cron schedule, only when chores are due.
+- [HA-Nemlig](https://github.com/magnuspihl/HA-Nemlig) - Copies the Grocy shopping list into a Nemlig.com basket and imports Nemlig orders into Grocy.
 - [JGH_GrocyAssistant](https://github.com/jgherruzo/JGH_GrocyAssistant) - Node-RED flows that run a Grocy assistant through a Telegram bot.
 - [MMM-grocy-contrib](https://github.com/SigristLabs/MMM-grocy-contrib) - MagicMirror module that shows Grocy data on a mirror display.
 - [MMM-Grocy-Mealplan](https://github.com/B0neD0ct0r/MMM-Grocy-Mealplan) - Early MagicMirror module that shows the Grocy meal plan for the week.
@@ -123,6 +134,7 @@ Archived, deprecated and stale projects, kept for reference and as starting poin
 - [Grocy Picnic](https://github.com/koenieee/Grocy-Picnic) - Python connector that adds Picnic online supermarket orders to Grocy.
 - [Grocy Trolley](https://github.com/finn-wa/grocy-trolley) - Text-based tool that imports online shop products into Grocy and sends Grocy shopping lists to online orders.
 - [grocy-klimadb-importer](https://github.com/zunin/grocy-klimadb-importer) - Importer for a KlimaDB xlsx spreadsheet, loading its data into Grocy.
+- [grocy-unit-import-script](https://gitlab.com/Erik.Lundstedt/grocy-unit-import-script) - PHP script that imports quantity units into Grocy.
 - [GrocyPY](https://github.com/rourke750/GrocyPY) - Python tool for importing online receipts into Grocy, dating from 2019.
 - [LidGroSyncer](https://github.com/vorostamas/LidGroSyncer) - Python script that adds starred Lidl receipt items to Grocy, creating missing products.
 - [lidl-to-grocy](https://github.com/jarvisquis/lidl-to-grocy) - Python script that adds products from the latest Lidl receipt to Grocy by barcode.
@@ -134,11 +146,13 @@ Archived, deprecated and stale projects, kept for reference and as starting poin
 
 ## Libraries
 
+- [@digital-alchemy/grocy](https://www.npmjs.com/package/@digital-alchemy/grocy) - TypeScript API adapters for Grocy in the Digital Alchemy framework.
 - [grocy-python-openapi](https://github.com/fipwmaqzufheoxq92ebc/grocy-python-openapi) - Python package for the Grocy API, installed with pip or setup.py.
 - [grocy-rs (jglauche)](https://github.com/jglauche/grocy-rs) - Rust interface for Grocy, with no README.
 - [GrocyPosh](https://github.com/gen2fish/GrocyPosh) - PowerShell wrapper for the Grocy API.
 - [pygrocy (DellanX)](https://github.com/DellanX/pygrocy) - Python client library for the Grocy API that installs with pip.
 - [pygrocy (SebRut)](https://github.com/SebRut/pygrocy) - Python API client that its author stopped maintaining.
+- [pygrocy-ext](https://pypi.org/project/pygrocy-ext/) - Extended release of the pygrocy client on PyPI.
 - [pygrocy2](https://github.com/iamkarlson/pygrocy2) - Archived Python client for Grocy, replaced by grocy-py.
 - [pygrocydm](https://github.com/fossabot/pygrocydm) - Python client for managing Grocy data entities such as products, chores and locations.
 
@@ -157,10 +171,12 @@ Archived, deprecated and stale projects, kept for reference and as starting poin
 - [grocy_cli](https://github.com/jglauche/grocy_cli) - Ruby command-line interface for Grocy, at an early proof-of-concept stage.
 - [grocy_PowerBI](https://github.com/dotnjet/grocy_PowerBI) - Extracts Grocy data through its API for Power BI reports.
 - [LPC-Grocy-Utils](https://github.com/MrNavaStar/LPC-Grocy-Utils) - Small utility application intended to make everyday work with Grocy easier.
+- [Pantry Party](https://github.com/PantryParty/pantry_party) - Angular web app that connects to a Grocy server through its API and includes a setup wizard for it.
 
 ## Deployment
 
 - [ansible-grocy-bare-metal](https://github.com/dfedde/ansible-grocy-bare-metal) - Ansible playbook that installs Grocy on a Debian server.
+- [ansible-grocy](https://gitlab.com/corymollet/ansible-grocy) - Ansible playbooks that deploy Grocy with docker-compose on Fedora.
 - [cloud-grocy](https://github.com/abhinavrau/cloud-grocy) - Script that deploys Grocy on AWS with TLS, DNS registration and daily database backups.
 - [docker-apache2-grocy](https://github.com/mback2k/docker-apache2-grocy) - Personal Docker image that runs Grocy on an Apache2 web server.
 - [docker-barcodebuddy](https://github.com/WoosterInitiative/docker-barcodebuddy) - Docker setup for Barcode Buddy, the barcode add-on for Grocy.
@@ -171,17 +187,19 @@ Archived, deprecated and stale projects, kept for reference and as starting poin
 - [grocy-compose](https://github.com/rickyjericevich/grocy-compose) - Docker Compose file for deploying Grocy.
 - [Grocy-Debian](https://github.com/Will711990/Grocy-Debian) - Install script that sets up Grocy on a fresh Debian system.
 - [grocy-docker (grocy)](https://github.com/grocy/grocy-docker) - Community Docker setup, archived and marked as outdated.
+- [grocy-docker (lukaskorte)](https://gitlab.com/lukaskorte/grocy-docker) - Fork of the community Docker setup with a Helm chart.
 - [grocy-docker (rf152)](https://github.com/rf152/grocy-docker) - Docker containers for running Grocy.
 - [grocy-docker2](https://github.com/kenandroid/grocy-docker2) - Container build setup for Grocy with a docker-compose quickstart that pins an image tag.
-- [grocy-helm](https://github.com/RayeEvtuch/grocy-helm) - Unofficial Helm chart for installing Grocy on a Kubernetes cluster.
+- [grocy-formula](https://gitlab.com/cremona-salt/grocy-formula) - Salt formula that deploys Grocy.
 - [grocy-helm-chart](https://github.com/sofixa/grocy-helm-chart) - Archived Helm chart.
+- [grocy-helm](https://github.com/RayeEvtuch/grocy-helm) - Unofficial Helm chart for installing Grocy on a Kubernetes cluster.
 - [grocy-install](https://github.com/Tallyrald/grocy-install) - Scripts that install Grocy and its PHP requirements on Ubuntu 22.04.
 - [grocy-platformsh](https://github.com/kotnik/grocy-platformsh) - Repository for running Grocy on Platform.sh by pushing it to a Platform.sh project.
 - [grocy-server-termux](https://github.com/languagemaniac/grocy-server-termux) - Installation script that sets up a Grocy server on Android through Termux.
 - [grocy_Ansible](https://github.com/MihailMecetin/grocy_Ansible) - Ansible playbook that installs Grocy on Ubuntu, with Azure scripts to create and delete the VM.
 - [hw2k_grocy_ynh](https://github.com/7357-2022/hw2k_grocy_ynh) - YunoHost package fork of Grocy made for the HW2K website.
-- [iocage-plugin-grocy](https://github.com/cykacookie/iocage-plugin-grocy) - Plugin that runs Grocy in a FreeBSD jail through iocage.
 - [iocage-plugin-grocy (dacto)](https://github.com/dacto/iocage-plugin-grocy) - Plugin that installs Grocy on FreeBSD through iocage, with settings managed as iocage properties.
+- [iocage-plugin-grocy](https://github.com/cykacookie/iocage-plugin-grocy) - Plugin that runs Grocy in a FreeBSD jail through iocage.
 - [k8s-grocy](https://git.sr.ht/~johnhamelink/k8s-grocy/) - Kubernetes configuration.
 - [LinuxServer Grocy container](https://github.com/linuxserver/docker-grocy) - LinuxServer.io image, deprecated in December 2026.
 - [rockpro64 install log](https://github.com/refactoriel/rockpro64) - Installation log for Grocy, NextCloudPi and Armbian on a RockPro64.

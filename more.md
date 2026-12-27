@@ -26,15 +26,22 @@ Small, early and personal projects that complement the [main list](readme.md). C
 ## Forks and Alternative Servers
 
 - [Anita Stock](https://github.com/SebatjaUwU/Grocy) - Docker setup that runs Grocy as the inventory system for a beauty shop, with Spanish setup steps.
+- [estock-lite](https://github.com/mkblbj/estock-lite) - Embeds Grocy as the stock core of an e-shop system and adds LDAP and API key authentication middleware.
+- [Grocy (ajlunis tweaks)](https://github.com/ajlunis/grocy) - Grocy fork with a reworked stock overview layout and filters.
+- [Grocy (conghongbo React migration)](https://github.com/conghongbo/grocy) - Fork that is moving Grocy pages such as the batteries overview to React.
 - [Grocy (oliversum fork)](https://github.com/oliversum-ch/grocy) - Grocy fork that adds a location dropdown for equipment and barcode changes.
+- [Grocy Extended](https://github.com/AnasHafsi/grocy-extended) - Fork that follows upstream releases and publishes its own Docker images and changelog.
 - [Grocy fork with copy fix](https://github.com/rayw-lab/grocy) - Grocy fork with a fix for conversion when copying a product.
+- [Grocy Modern](https://github.com/chrisi0801/grocy-modern) - German mobile-first fork with a household budget and separate household profiles.
 - [Joyful Home](https://github.com/Yueh-H/joyful-home) - Household web app built on Grocy, with stock, shopping, maintenance reminders and natural language input.
+- [open-grocy](https://github.com/nullishamy/open-grocy) - Grocy fork with its own CI and container builds.
 
 ## Android
 
 - [Grocy Android (erp-android)](https://github.com/sunmughan/erp-android) - Open-source Android client for Grocy; its README says version 2.0 is not yet released.
 - [grocy-android (elabonarsky)](https://github.com/elabonarsky-dev/grocy-android) - Android client for Grocy built on the official Grocy API.
 - [Krocy](https://github.com/srfmolina/Krocy) - Grocy client for Android and desktop built with Kotlin Multiplatform.
+- [Med](https://github.com/samest/med-android) - Fork of Grocy Android published under the name Med.
 
 ## iOS
 
@@ -72,6 +79,9 @@ Small, early and personal projects that complement the [main list](readme.md). C
 
 ## Barcode Scanning
 
+- [Barcode Buddy (roosmsg fork)](https://github.com/roosmsg/barcodebuddy) - Barcode Buddy fork with Albert Heijn and Zooplus lookup providers and purchase prices from Grocy userfields.
+- [Barcode Buddy AI](https://github.com/bxjrke/barcodebuddyAI) - Barcode Buddy fork that adds AI-assisted default locations for new products.
+- [Barcode Buddy Federation Server](https://github.com/Forceu/barcodebuddy-federation) - Runs a Redis-backed server that stores and returns shared barcode lookups in the GrocyBarcodes format.
 - [barcode-buddy](https://github.com/ksclark-projects/barcode-buddy) - Barcode Buddy for Grocy, which takes barcodes from scanners and passes them on to Grocy.
 - [go-barcode-to-bcw](https://github.com/Leeft/go-barcode-to-bcw) - Go app that reads USB barcode scanner input and forwards each code to the Grocy Barcode Wizard API.
 - [Grocy Barcode Wizard](https://github.com/Leeft/grocy-barcode-wizard) - Mobile-first web front end for scanning barcodes and running inventory tasks in Grocy.
@@ -89,24 +99,28 @@ Small, early and personal projects that complement the [main list](readme.md). C
 - [Basil Capture](https://github.com/sabourinj/basil-capture) - Raspberry Pi setup that consumes a scanned item from Grocy and shows the result on a screen over MQTT.
 - [ESP32_GrocyClient](https://github.com/changzhen976/ESP32_GrocyClient) - ESP32 barcode client that adds stock to Grocy through the REST API; consuming stock is not yet done.
 - [FridgeIO](https://github.com/LouisMasson/FridgeIO) - Camera-based fridge inventory that uses Gemini to recognize products and keeps the stock in Grocy.
+- [Grocy Checkout Partner](https://gitlab.com/Lime-Parallelogram/grocy-checkout-partner) - ESP32 firmware that works with Grocy from a screen and a weight module.
 - [Grocy Kitchen Kiosk](https://github.com/specialcoconut/inventory_manager) - Touch kiosk PWA for Grocy with a barcode scanner and a Brother label printer for consume, search and add.
 - [grocy_esp32_scale](https://github.com/lazaro-el/grocy_esp32_scale) - ESP32 scale project meant to update Grocy stock.
 - [grocy_p4_esp32_terminal](https://github.com/knewg/grocy_p4_esp32_terminal) - Touchscreen inventory terminal for an ESP32-P4 board that adds or consumes one Grocy unit per tap.
 - [Intake](https://github.com/JesseFPV/grocy_scanner) - Raspberry Pi touchscreen app that adds or removes Grocy stock when a USB barcode scanner reads a code.
 - [kitchen-wall](https://github.com/ivanillka/kitchen-wall) - Android tablet kitchen dashboard with a Grocy storage map, barcode scanner and Home Assistant voice control.
 - [public-kitchen-display](https://github.com/ElGwd/public-kitchen-display) - Raspberry Pi kitchen display that shows a shared Grocy shopping list, products and recipes.
+- [SmartFridge](https://github.com/ChaOsRul3z/SmartFridge) - Runs Python scripts on a smart fridge that call the Grocy API and includes a PHP barcode lookup plugin for Grocy.
 
 ## Label Printing
 
 - [grocy-zpl](https://github.com/hagerman/grocy-zpl) - Prints Grocy labels on Zebra printers through the printer's IPP URL.
 - [grocy_printer](https://github.com/jtommi/grocy_printer) - Service that prints Grocy product labels on a CUPS printer when Grocy sends a label request.
 - [label_web_2](https://github.com/cvergaray/label_web_2) - CUPS label print service with Grocy label templates, configurable without code changes.
+- [tspl-print-api](https://github.com/gergof/tspl-print-api) - REST API that prints to TSPL label printers, with a sample config for printing Grocy grocycode labels.
 
 ## Home Assistant Integrations
 
 - [Barcode Router](https://github.com/needo37/barcode_router) - Home Assistant integration that routes scanned barcodes to Grocy to check, add stock or create products.
 - [Basil for Home Assistant](https://github.com/sabourinj/basil-ha) - Home Assistant integration and dashboard cards for Basil's shopping list, stock, meal plan and chores.
 - [familyboard-pantry-ha](https://github.com/GoDigitalizeMe/familyboard-pantry-ha) - Home Assistant integration that gives each pantry location a barcode and reads and writes Grocy over REST.
+- [Friday's ZenOS-AI](https://github.com/nathan-curtis/zenos-ai) - Includes a Grocy plugin that feeds Grocy inventory data into a Home Assistant AI framework.
 - [Grocery Hub](https://github.com/sibero80/grocery_hub) - Home Assistant integration that compares Colombian store prices and reads Grocy's product catalog.
 - [Grocy AI for Home Assistant](https://github.com/RatchetGK/ha-grocy-ai) - Home Assistant integration with barcode booking, AI best-before dates from photos and expiry alerts.
 - [Grocy Filament Inventory](https://github.com/Tothdav/grocy_filament_inventory) - Home Assistant integration that exposes each Grocy filament product as a sensor with its amount in grams.
@@ -117,9 +131,13 @@ Small, early and personal projects that complement the [main list](readme.md). C
 - [grocy-connectlife-sync](https://github.com/dkiprushev/grocy-connectlife-sync) - Home Assistant integration that syncs Grocy locations and shopping lists with a ConnectLife refrigerator.
 - [HA Boodschappen](https://github.com/mbeerden/ha-boodschappen) - Home Assistant shopping list per store, sorted by walking route with Grocy product groups.
 - [ha-foodflow](https://github.com/kapalulz/ha-foodflow) - Home Assistant integration that shows FoodFlow menu, queue, shopping list and reminder cards built on Grocy.
-- [ha-grocy](https://github.com/mrtncode/ha-grocy) - Home Assistant custom integration for Grocy 3.2 and later that talks to an existing Grocy installation.
 - [ha-grocy-meal-sections](https://github.com/bronzedragon/ha-grocy-meal-sections) - Home Assistant integration that creates a sensor for each Grocy meal-plan section with its serving time.
+- [ha-grocy](https://github.com/mrtncode/ha-grocy) - Home Assistant custom integration for Grocy 3.2 and later that talks to an existing Grocy installation.
+- [ha-pyscript](https://github.com/psychopenguin/ha-pyscript) - Pyscript apps for Home Assistant, including apps/grocy.py that calls the Grocy API with a configured URL and key.
+- [HA-scraper](https://github.com/Glitchtit/HA-scraper) - Fills Home Assistant storage with Finnish grocery store products, and a Grocy import then adds the queued products to Grocy stock.
 - [hass-chefkoch-grocy](https://github.com/ClawScar/hass-chefkoch-grocy) - Home Assistant integration that imports Chefkoch recipes into Grocy without creating products or stock.
+- [Heizungssteuerung](https://github.com/freezweb/de.freezweb.heizungssteuerung) - Revolution Pi heating control linked to Home Assistant over MQTT that polls Grocy for stock withdrawals to track pool chemical.
+- [home_assistant_stuff](https://github.com/JMack89427/home_assistant_stuff) - Home Assistant configuration with a script that adds food identified in photos to Grocy inventory and a theme installer for Grocy.
 - [Kroger Restock](https://github.com/thermitehash/ha-kroger-restock) - Home Assistant integration that syncs a grocery list to a Kroger cart and reports Grocy status for items.
 - [rationPlaner](https://github.com/NilsAla/rationPlaner) - Home Assistant prototype for kitchen stock, weekly meal plans and shopping lists, with Grocy as backend.
 - [SNO-HA Grocy](https://github.com/SyncNetOps/sno_ha_grocy_custom) - Home Assistant integration for Grocy with an auto-installer and five custom dashboard cards.
@@ -131,17 +149,22 @@ Small, early and personal projects that complement the [main list](readme.md). C
 - [grocy-recipe-card](https://github.com/Lime-Parallelogram/grocy-recipe-card) - Home Assistant dashboard card that displays Grocy recipes, including their ingredients.
 - [HA_GrocyStock-card](https://github.com/Kevin-n19/HA_GrocyStock-card) - Home Assistant Lovelace card that displays Grocy stock fetched from the Grocy API.
 - [Home Assistant custom cards](https://github.com/kdw2060/hassio-custom-cards) - Lovelace card collection that includes a card for Grocy chores and tasks.
+- [KitcheCom](https://github.com/NewLexicon/KitcheCom) - Home Assistant kitchen touchscreen hub that bundles a Lovelace card showing the Grocy meal plan.
 
 ## Home Assistant Add-ons
 
 - [addon-grocy](https://github.com/JorgeBeserra/addon-grocy) - Home Assistant community add-on that runs Grocy.
 - [Grocy AI Assistant](https://github.com/w00v91/grocy-ai-assistant) - Home Assistant add-on with a FastAPI backend that uses AI to normalize product data and sync it with Grocy.
+- [Grocy Item Scanner](https://github.com/Aesgarth/HA-Tools) - Runs a Home Assistant add-on with a camera barcode scanner web page that sends scanned items to the Grocy API.
 - [Grocy Vision AI](https://github.com/Fabpsil/grocy-ai) - Home Assistant add-on that uses Google Gemini to add products from package photos to Grocy.
 - [grocy-mcp add-on](https://github.com/attmous/grocy-mcp-addon) - Home Assistant add-on that runs grocy-mcp as a persistent HTTP MCP server.
 - [grocy-shopping](https://github.com/Drigster/grocy-shopping) - Home Assistant app that imports Rimi receipts into Grocy and stores Rimi and Selver prices in product fields.
 - [HA-apps (Glitchtit)](https://github.com/Glitchtit/HA-apps) - Home Assistant add-on repository that includes the Grocy Stock and Grocy Scraper add-ons.
 - [ha-apps (thermitehash)](https://github.com/thermitehash/ha-apps) - Home Assistant app repository whose Pantry Hub app keeps Grocy stock in step with RFID tag reads.
 - [HA-Pantry](https://github.com/sakienvirotech/ha-pantry) - Home Assistant app that adds products to Grocy with a USB or Bluetooth barcode scanner and online lookup.
+- [hassio-addons (Grocy add-on)](https://github.com/Calimerorulez/hassio-addons) - Packages Grocy as a Home Assistant add-on in a repository of add-on definitions.
+- [kdw2060 Home Assistant add-ons](https://github.com/kdw2060/hassio-addons) - Home Assistant add-on repository whose API consumer example maps Grocy API calls to three Home Assistant sensors.
+- [Spesa Online](https://github.com/IRONROCK20/spesa_online) - Runs a Home Assistant add-on that reads the Grocy shopping list through the Grocy API and shows it on a web page.
 
 ## Automation
 
@@ -154,10 +177,12 @@ Small, early and personal projects that complement the [main list](readme.md). C
 - [HomeAssistant modular automation](https://github.com/KermodeS/HomeAssistant) - Home Assistant automation modules, including one that fetches Grocy chores and sends notifications.
 - [Jeedom Plugin](https://hotfirenet.github.io/jeedom_docs/plugins/grocy/fr_FR/) - Plugin for the Jeedom home automation system, documented in French.
 - [Kitchen cooking engine](https://github.com/R00S/meater-in-local-haos) - Home Assistant cooking system that can sync shopping and stock items with Grocy.
+- [Life Assistant](https://github.com/nickzou/life-assistant) - Creates Grocy meal plan entries from ClickUp task webhooks through a Grocy service module.
 - [WLED Grocy Indicator](https://github.com/samaro119/WLED_Grocy_Indicator) - Python scripts that set WLED room lights to show the state of Grocy chores for each room.
 
 ## Voice and Chat Bots
 
+- [Asimov](https://github.com/knevitzmello/Asimov) - Sends Grocy API requests through a Home Assistant webhook from a voice assistant that listens for a Vosk wake word.
 - [Grocy Agent UI](https://github.com/jameshansen/Grocy-ElevenLabs-ElevenAgent-UI) - Voice-first tablet front end that adds items to Grocy through an ElevenLabs voice agent.
 - [GrocyAI-Backend](https://github.com/BurrrY/GrocyAI-Backend) - REST API that connects Grocy to ChatGPT, ElevenLabs and Whisper.
 - [GrocyAI-Frontend](https://github.com/BurrrY/GrocyAI-Frontend) - Simple test frontend for the GrocyAI backend that accepts text and voice input.
@@ -167,15 +192,16 @@ Small, early and personal projects that complement the [main list](readme.md). C
 
 ## AI and MCP
 
+- [aoop-mcp](https://github.com/Spectralpt/aoop-mcp) - MCP server that exposes Grocy shopping list, task and user endpoints as tools for AI agents.
 - [Barcode Scout](https://github.com/vkoukis/barcode-scout) - AI agent for Grocy that aims to handle barcode scanning, still a work in progress.
 - [Brewing MCP](https://github.com/johndoyle/brewing-mcp) - MCP platform for brewing tools that includes a Grocy MCP server.
 - [FoodTracker](https://github.com/kimjammer/FoodTracker) - Discord-driven kitchen assistant that uses Gemini and the grocy-mcp server to manage stock, meals and chores.
 - [Grocy AI task management](https://github.com/zapawc/grocy-ai-task-management) - Documentation-first reference for using a conversational AI to find and update Grocy tasks.
 - [Grocy Assistant (snksqldba88)](https://github.com/snksqldba88/grocy-assistant) - Flask chat interface that uses natural language to work with Grocy inventory, runs in Docker.
 - [Grocy Butler](https://github.com/jtitley/grocy-gpt-enriched-api) - Cloudflare Worker that puts an enriched, GPT-friendly API in front of a private Grocy instance.
-- [Grocy MCP (thijserven)](https://github.com/thijserven/grocy-mcp) - TypeScript MCP server covering all 87 discovered Grocy API operations over stdio or HTTP.
 - [Grocy MCP (AnasHafsi)](https://github.com/AnasHafsi/grocy-mcp) - MCP server that exposes the Grocy REST API to AI agents over stdio or HTTP with a bearer token.
 - [Grocy MCP (anishanilkumar)](https://github.com/anishanilkumar/grocy-mcp) - MCP server with 27 tools that lets an AI assistant read and manage Grocy stock, products and shopping lists.
+- [Grocy MCP (thijserven)](https://github.com/thijserven/grocy-mcp) - TypeScript MCP server covering all 87 discovered Grocy API operations over stdio or HTTP.
 - [Grocy MCP Server](https://github.com/rabefabi/grocy-mcp) - MCP server for Grocy stock, expiry dates, shopping lists, recipes and meal plans, as an add-on or standalone.
 - [grocy-ai-connect](https://github.com/chgold/grocy-ai-connect) - Sidecar that exposes Grocy REST endpoints as Servio-protocol tools for AI agents, with a free tier.
 - [grocy-mcp (daniel-iliesh)](https://github.com/daniel-iliesh/grocy-mcp) - MCP server for Grocy in Home Assistant, with SSE transport and ingress session authentication.
@@ -192,10 +218,11 @@ Small, early and personal projects that complement the [main list](readme.md). C
 - [mcp-grocy (opinionated fork)](https://github.com/datagen24/mcp-grocy) - Opinionated MCP server for Grocy, forked from mcp-grocy, that exposes a curated tool set.
 - [OpenClaw Grocy Skill](https://github.com/alexrenin/openclaw-grocy-skill) - OpenClaw skill that reads and writes Grocy stock, products, recipes and shopping lists over the REST API.
 - [Pantrix](https://github.com/WoosterTech/pantrix) - Project that extends Grocy with LLM features and starter data.
-- [Pantry](https://github.com/priyam-k/grocy-assistant) - Mobile chat page where Claude reads and updates Grocy stock, shopping lists and recipes.
 - [pantry-mcp](https://github.com/Globostofo/pantry-mcp) - Remote MCP server that lets AI agents read and update Grocy stock, recipes, meal plan and shopping list.
+- [Pantry](https://github.com/priyam-k/grocy-assistant) - Mobile chat page where Claude reads and updates Grocy stock, shopping lists and recipes.
 - [PersonalTrainer](https://github.com/BarbiLuca/PersonalTrainer) - Personal health CLI that pulls Garmin, Hevy, Technogym and YAZIO data and records planned foods in Grocy.
 - [pv-grocy](https://github.com/HappyCynic/pv-grocy) - MCP server with 79 tools for a Grocy household, covering stock, shopping, recipes, meal plan and chores.
+- [Stratum CLI](https://github.com/choruzo/CLI) - Terminal assistant with a Grocy connector skill for pantry stock, expiring items, recipes and shopping list tasks.
 - [unified-home-mcp](https://github.com/k101aa/unified-home-mcp) - Monorepo of MCP servers for Grocy, Firefly III and wardrobe, with a Grocy-only package and a combined server.
 
 ## Recipes and Meal Planning
@@ -211,11 +238,14 @@ Small, early and personal projects that complement the [main list](readme.md). C
 - [Recipie](https://github.com/anishanilkumar/recipie) - Offline recipe PWA that shows whether Grocy stock covers each recipe, with an MCP connector for Claude.
 - [rescue-meal](https://github.com/godekd3133/rescue-meal) - Korean-language inventory and meal planner with receipt import and a Grocy panel.
 - [Reseptipalvelu](https://github.com/PDFer/reseptipalvelu) - Flask web interface for recipes and Grocy's meal plan, configured with a Grocy URL and API key.
+- [Ruokavarasto](https://github.com/PDFer/ruokavarasto) - Imports recipes from web URLs and photos and saves URL imports to Grocy, since saving photo recipes to Grocy is not yet available.
 
 ## Receipts, Stores and Data Imports
 
 - [Cambusa](https://github.com/sorge13248/cambusa) - Self-hosted pantry app whose CLI migrates products, barcodes and locations from Grocy.
 - [Despensa Ticket Importer](https://github.com/molinero95/HA-Grocy-Ticket-Importer) - Home Assistant integration that imports shopping tickets into Grocy, with CI tests against Grocy 4.7.1.
+- [Foodwise](https://gitlab.com/Slyceth/foodwise) - Lists healthy Albert Heijn offers and includes an importer for digital receipts into Grocy.
+- [Garde-manger](https://github.com/nivuus/home-stock) - Imports Grocy data into a Home Assistant household stock integration and checks the migration from Grocy.
 - [Grocy Max](https://github.com/topogoogles/grocy-max) - Data migration tool that imports CSV product data into Grocy, mapping fields and creating reference data.
 - [Grocy Receipt Importer](https://github.com/samuelcomplex/grocy-receipt-importer) - Self-hosted web app that extracts items from receipt PDFs and imports selected ones into Grocy.
 - [Grocy-Import](https://github.com/erikbfriedman/Grocy-Import) - Spreadsheet import tool for Grocy.
@@ -232,10 +262,12 @@ Small, early and personal projects that complement the [main list](readme.md). C
 - [receipt-import-coop](https://github.com/avajadi/receipt-import-coop) - Imports Coop receipt PDFs into Grocy stock; the project has been merged into a vendor plugin.
 - [receipt-to-grocy](https://github.com/stillill360/receipt-to-grocy) - Pipeline that parses receipts from Paperless-ngx and adds the items to Grocy inventory.
 - [ReceiptScanner](https://github.com/Raph563/ReceiptScanner) - Grocy add-on that reads receipts on the purchase page and imports the lines. Requires NerdCore.
+- [structr-recipe](https://github.com/FlamingLasrSwrd/structr-recipe) - Imports Grocy product, unit, location and stock exports into its meal planning data model through tools/import_grocy.py.
 - [vorrat-assistent](https://github.com/julian-krause/vorrat-assistent) - Workflows in n8n that import REWE receipts into Grocy and suggest recipes and weekly plans through Telegram.
 
 ## Tools and Sync
 
+- [Andon](https://github.com/shrippen/andon) - Adds missing items to Grocy through its API from a self-hosted IT and freelance dashboard.
 - [Basil Server](https://github.com/sabourinj/basil-server) - Back end that serves Grocy's REST API from Grocy's database and adds routes for the Basil apps.
 - [Fleuron](https://github.com/Jones2807/Fleuron-Planer-Shopping-ToDo-App) - Family calendar, to-do and shopping-list app on CalDAV with an optional per-workspace Grocy integration.
 - [Grocy Analytics ETL](https://github.com/manuelalen/grocy-house) - Python ETL pipeline that copies Grocy stock and transaction history into a MySQL data warehouse.
@@ -255,11 +287,18 @@ Small, early and personal projects that complement the [main list](readme.md). C
 - [GrocyTransformingProxy](https://github.com/cvergaray/GrocyTransformingProxy) - Proxy that adds a default stock_label_type to Grocy stock-add requests that the Grocy.Mobile iOS app omits.
 - [grofff](https://codeberg.org/basxto/grofff) - Fixes Open Food Facts data in Grocy.
 - [Grot2Buy](https://github.com/BK01011/grot2buy) - Two-way sync between Grocy, Buy Me a Pie and a local shopping list, with a PWA.
+- [Household inventory loader](https://github.com/dylancm/homelab) - Contains a household inventory reconciler and a loader CLI that call the Grocy API.
 - [household-hub](https://github.com/jose-pedreanez/household-hub) - Self-hosted kitchen system on Grocy and Mealie that scans groceries in, plans meals and builds store lists.
+- [Korbuino](https://github.com/lesecuritae/Korbuino) - Sends shopping list items to a Grocy server through its API as one feature of a supermarket offer comparison app.
 - [mealie-grocy-sync](https://github.com/thoreinstein/mealie-grocy-sync) - Service that deducts ingredients of cooked Mealie recipes from Grocy stock and reports unmapped items.
+- [Menucard](https://github.com/arnodeceuninck/menucard) - Fetches product stock from a Grocy server with the pygrocy client in a menu card fetcher script.
+- [Orbit](https://github.com/scottlinddk/Orbit) - Includes a Grocy integration package that connects the Orbit household dashboard to a Grocy instance.
 - [planner-api2](https://github.com/aindilis/planner-api2) - Plans household restocking from Grocy stock, with an execution API that supports replanning and undo.
 - [ProductHelper](https://github.com/Raph563/ProductHelper) - Grocy add-on for barcode lookup, product photo search and product forms. Requires NerdCore.
 - [slipway](https://github.com/fluv/slipway) - Web page that turns household data, including Grocy stock and meal plan, into a short daily list of actions.
+- [Stoa](https://github.com/the-d-b/stoa) - Pulls Grocy products, chores and tasks into a self-hosted multi-user homelab dashboard.
+- [stockbot](https://github.com/Rhionin/stockbot) - Includes an optional grocy-sync service that pushes products into a Grocy server.
+- [SyncLab](https://github.com/harshit27gupta/SyncLab) - Android test harness that injects network faults into a Grocy client and checks the state of an unmodified Grocy backend directly.
 
 ## Deployment
 
@@ -287,11 +326,16 @@ Small, early and personal projects that complement the [main list](readme.md). C
 ## Other
 
 - [Basil Suite](https://github.com/sabourinj/Basil) - Hub for the Basil suite of Grocy apps, with an app map, an agent skill and contract tests.
+- [Bon](https://github.com/nime42/Bon) - Order system that keeps a local cache of Grocy product IDs and updates it from Grocy.
+- [Brenham Country Club chef suite](https://github.com/watchtower2432/Brenham-Country-Club) - Chef suite backend that reads a Grocy URL from its configuration and runs a Grocy service in Docker Compose for inventory tracking.
+- [FamilyHub](https://github.com/xehafi/FamilyHub) - Household app whose shopping list and stock pages read and write a local Grocy instance through its REST API.
 - [FoodAlly Grocy bridge](https://github.com/salam/FoodAlly) - Small client that links a local Grocy to the FoodAlly service with outbound connections only.
 - [Grocy companion (Nextcloud)](https://github.com/Rudd-O/grocycompanion) - Nextcloud app that shows meal plan shortfalls and bulk-imports shopping lists and deliveries as stock.
 - [Grocy Next (TudorAndrei)](https://github.com/TudorAndrei/grocy-next) - Python FastAPI household API that aims for Grocy v4.5.0 API compatibility, with an MCP server.
 - [Grocy website](https://github.com/grocy/grocy-website) - Source code of the Grocy marketing website at grocy.info.
+- [kanomnom-python-server](https://github.com/tarmily-kanomnom-000/kanomnom-python-server) - FastAPI server with services, caches and manifest tooling that manage a Grocy instance.
 - [omarchy-grocy](https://github.com/shadetheory/omarchy-grocy) - Omarchy bar widget showing Grocy stock and next Monday's shopping list, with optional Kroger prices.
 - [OpenClaw Kitchen](https://github.com/brokemac79/openclaw-kitchen) - Self-hosted weekly meal planner with cookbook and shopping list that can connect to Grocy.
+- [Tare](https://github.com/trig-point/tare) - Nutrition and body composition tracker that reads pantry stock from a Grocy instance when its Grocy URL and API key are set.
 - [timeDivisionHome](https://github.com/smoxy/timeDivisionHome) - Shared-house setup where Grocy keeps the shopping list and Donetick keeps the chores.
 - [WM Keyboard addons](https://github.com/wasi-master/wmkeyboard-addon-repository) - WM Keyboard addon repository with a Grocy plugin for the shopping list and stock alerts.

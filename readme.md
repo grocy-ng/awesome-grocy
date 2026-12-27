@@ -89,6 +89,8 @@
 - [Brother QL Grocy Labels](https://github.com/sam159/brotherql_grocylabels) - Webhook service that prints DataMatrix or QR labels on Brother QL printers.
 - [Grocy Label Printer Brother](https://github.com/miguelangel-nubla/grocy-label-printer-brother) - Flask label webhook for Brother QL thermal printers.
 - [Thermal Print Node](https://github.com/malte-m-hansen/thermal-print-node) - Prints shopping lists and inventory on a thermal receipt printer.
+- [ESC/P Label Printer](https://github.com/miguelangel-nubla/grocy-label-printer-escpos) - Flask server that prints Grocy labels on ESC/P thermal printers.
+- [hass-niimbot](https://github.com/eigger/hass-niimbot) - Home Assistant integration for Niimbot printers, with an example that prints Grocy product labels.
 
 ## Home Assistant
 
@@ -177,6 +179,7 @@
 - [YunoHost](https://github.com/YunoHost-Apps/grocy_ynh) - Package that installs and upgrades Grocy on YunoHost.
 - [NixOS](https://github.com/NixOS/nixpkgs/blob/master/nixos/modules/services/web-apps/grocy.nix) - Service module in nixpkgs.
 - [Arch Linux](https://aur.archlinux.org/packages/grocy) - Server package in the AUR.
+- [Unraid](https://ca.unraid.net/apps/grocy-1i019vi0vukzea) - Template in Unraid Community Applications.
 
 ## Guides and Videos
 
