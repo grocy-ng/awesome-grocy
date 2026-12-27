@@ -29,7 +29,7 @@
 
 ## Official
 
-- [Grocy](https://github.com/grocy/grocy) - Web app for stock, shopping lists, recipes, meal plans, chores, tasks and batteries.
+- [Source code](https://github.com/grocy/grocy) - Web app for stock, shopping lists, recipes, meal plans, chores, tasks and batteries.
 - [Website](https://grocy.info) - Features, live demos, changelog and the official add-on list.
 - [Grocy Desktop](https://github.com/grocy/grocy-desktop) - Runs Grocy as a Windows application without a web server to manage.
 - [Translations](https://app.transifex.com/grocy/grocy/) - Transifex project for translating Grocy.
@@ -107,7 +107,7 @@
 ## Automation and Notifications
 
 - [Grocylink](https://github.com/c42u/grocylink) - Sends expiry alerts and syncs items with CalDAV calendars.
-- [Node-RED Nodes](https://github.com/democratize-technology/node-red-contrib-grocy) - Node-RED nodes for stock, shopping lists, chores and batteries.
+- [Node-RED Nodes](https://github.com/democratize-technology/node-red-contrib-grocy) - Flow nodes for stock, shopping lists, chores and batteries.
 - [n8n Node](https://github.com/iotemylabs/n8n-node-grocy) - Community n8n node for stock, shopping lists, recipes, meal plans and chores.
 - [grocy2mqtt](https://github.com/alkcxy/grocy2mqtt) - Publishes data such as the meal plan to MQTT topics.
 - [Grocy List to MQTT](https://github.com/tjhowse/grocy_list_to_mqtt) - Publishes a shopping list over MQTT for a thermal printer.
@@ -200,6 +200,6 @@
 
 ## Footnotes
 
-- [More projects](more.md) lists small, early and personal projects.
-- [Inactive projects](inactive.md) lists archived, deprecated and stale projects, meaning no commits since January 2025.
-- The logo comes from [Grocy](https://github.com/grocy/grocy), which Bernd Bestel publishes under the MIT license.
+The [more projects](more.md) file lists small, early and personal projects. The [inactive projects](inactive.md) file lists archived, deprecated and stale projects, meaning no commits since January 2025.
+
+The logo comes from Grocy, which Bernd Bestel publishes under the MIT license.
