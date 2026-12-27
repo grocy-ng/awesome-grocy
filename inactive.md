@@ -26,6 +26,12 @@ Archived, deprecated and stale projects, kept for reference and as starting poin
 
 ## Forks and Alternative Servers
 
+- [grocy blocked locations fork](https://github.com/fraklein/grocy) - Fork that can exclude a location from quick consumption.
+- [grocy Kroger receipt fork](https://github.com/zebfross/grocy) - Fork that imports Kroger receipt data into stock.
+- [grocy meal usage fork](https://github.com/Revanas/grocy) - Fork that adds a report of product use in the meal plan.
+- [grocy multi-instance fork](https://github.com/fgrsnau/grocy) - Fork that runs several instances from one install through a configurable data path.
+- [grocy permissions fork](https://github.com/WWU-IfAS/grocy) - Fork that hides unused features and tightens default permissions.
+- [grocy-diabetes](https://github.com/htpcent/grocy-diabetes) - Fork that adds nutritional values and product information for diabetes.
 - [grocybag](https://github.com/ifpthenq/grocybag) - Fork of Grocy that claims added features, which its README does not list.
 - [not-grocy-server](https://github.com/mohe2015/not-grocy-server) - Experimental Rust backend for the not-grocy fork.
 - [not-grocy](https://github.com/hackathi/not-grocy) - Archived fork of Grocy from 2021, with public demos never set up.
@@ -36,6 +42,9 @@ Archived, deprecated and stale projects, kept for reference and as starting poin
 - [Grocy for Wear OS](https://github.com/aimok04/grocy-for-wear-os) - Unofficial Wear OS app that shows Grocy shopping lists through a phone companion app.
 - [Grocy Legacy for Android](https://github.com/patzly/grocy-android) - Grocy Android, no longer developed and replaced by Grocy KMP.
 - [grocy-android (byi09)](https://github.com/byi09/grocy) - Android client for Grocy built on its official API, with stock overview and shopping lists.
+- [grocy-android label printing fork](https://github.com/wedganw/grocy-android) - App fork that prints labels for purchased stock entries.
+- [grocy-android pre-Lollipop fork](https://github.com/jadyndev/grocy-android) - App fork that runs on Android versions older than 5.0.
+- [grocy-android S-Kaupat fork](https://github.com/rkantos/grocy-android) - App fork that looks up products from the Finnish S-Kaupat store.
 - [grocy_app](https://github.com/Muesombrus/grocy_app) - Flutter mobile client for Grocy, with only the default Flutter starter text in the README.
 - [papilan](https://github.com/alinmistode/papilan) - Android client for Grocy with stock overview, offline shopping lists and barcode scanning.
 
@@ -86,11 +95,14 @@ Archived, deprecated and stale projects, kept for reference and as starting poin
 
 - [Grocy (archived copy)](https://github.com/kerozoli/grocy) - Archived copy of the Grocy Home Assistant integration.
 - [Grocy Home Assistant integration](https://github.com/custom-components/grocy) - Original Home Assistant integration, superseded by the iamkarlson fork.
+- [grocy integration (harry-bridge)](https://github.com/harry-bridge/grocy-hacs) - Integration fork with sensors for all products, locations and quantity units.
 - [Grocy shopping list (legacy)](https://github.com/smhgit/a8cfe7a8-6bc7-11ea-bc55-0242ac130003) - Legacy Home Assistant integration that adds a Grocy shopping list.
 - [grocy-home-assistant](https://github.com/vanHeemstraSystems/grocy-home-assistant) - Notes and configuration for running Grocy with Home Assistant, built on a Lovelace chores card.
 
 ## Home Assistant Cards
 
+- [Chores card (GJL91)](https://github.com/GJL91/lovelace-grocy-chores-card) - Chores card fork with a track-all button and extra due date options.
+- [Chores card with points](https://github.com/PaulGalm/lovelace-grocy-chores-card-with-points) - Chores card fork that adds points.
 - [Grocy chores card](https://github.com/isabellaalstrom/lovelace-grocy-chores-card) - Archived Lovelace card that shows Grocy chores and tasks.
 - [Grocy Meals Card](https://github.com/torrancew/lovelace-grocy-meals-card) - Lovelace card that shows the Grocy meal plan on a Home Assistant dashboard.
 - [Grocy tasks card (deprecated)](https://github.com/isabellaalstrom/lovelace-grocy-tasks-card) - Deprecated Lovelace card for Grocy tasks, replaced by the chores card.
@@ -168,6 +180,7 @@ Archived, deprecated and stale projects, kept for reference and as starting poin
 - [Grocy to Bring](https://github.com/heig/GrocyToBring) - Copies Grocy's missing products into a Bring! shopping list from a Docker container.
 - [grocy-alerts](https://github.com/corbolais/grocy-alerts) - CLI that checks Grocy for products due soon and sends alerts by email through SendGrid or to stdout.
 - [grocy-backup](https://github.com/jgoett154/grocy-backup) - Utility that backs up Grocy data to a flat JSON file and restores it through the API.
+- [grocy-desktop portable fork](https://github.com/MaskedRPGFan/grocy-desktop-portable) - Fork of the Windows app that keeps its data in a portable folder.
 - [grocy-importer](https://github.com/adaschma/grocy-importer) - Todo.txt actions for Grocy chores, with an overview and a journal for each chore.
 - [grocy-shopping-list-export](https://github.com/jmoseley/grocy-shopping-list-export) - Exports a Grocy shopping list through a Node script configured with the Grocy URL and API key.
 - [grocy-telegram-bot](https://github.com/markusressel/grocy-telegram-bot) - Archived Telegram bot that reports overdue Grocy chores through the REST API.
